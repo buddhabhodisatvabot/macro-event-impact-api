@@ -1,0 +1,8 @@
+{
+  "name": "macro-event-impact-api",
+  "version": "1.0.0",
+  "description": "Macro Event Impact Vector API — Lucid Agent paid API",
+  "scripts": { "test": "bun test", "dev": "bun run src/app.ts" },
+  "dependencies": { "hono": "^4", "zod": "^3", "uuid": "^9" },
+  "devDependencies": { "bun-types": "latest", "@types/uuid": "^9" }
+}
